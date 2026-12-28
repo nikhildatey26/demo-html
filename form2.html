@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <form action="/register" method="POST">
+
+        <h3>Student Registration</h3>
+
+        <p>HTML form demonstration</p>
+
+        <br><br>
+
+        <!-- Name -->
+        <label for="name">Full Name:</label>
+        <input
+            type="text"
+            id="name"
+            name="fullName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="pass">Password:</label>
+        <input
+            type="password"
+            id="pass"
+            name="password"
+            placeholder="Enter your password"
+            required
+        >
+
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <!-- City -->
+        <label for="city">City:</label>
+
+        <select name="city" id="city">
+            <option value="">Select City</option>
+            <option value="noida">Noida</option>
+            <option value="delhi">Delhi</option>
+            <option value="pune">Pune</option>
+        </select>
+
+        <br><br>
+
+        <!-- Skills -->
+        <label>Skills:</label>
+
+        <input type="checkbox" name="skills" id="html" value="HTML">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" name="skills" id="css" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" name="skills" id="js" value="JavaScript">
+        <label for="js">JavaScript</label>
+
+        <input type="checkbox" name="skills" id="react" value="React">
+        <label for="react">React</label>
+
+        <br><br>
+
+        <!-- About Yourself -->
+        <label for="textarea">About Yourself:</label>
+
+        <textarea
+            name="about"
+            id="textarea"
+            placeholder="Write about yourself"
+            rows="4"
+            cols="30"
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
